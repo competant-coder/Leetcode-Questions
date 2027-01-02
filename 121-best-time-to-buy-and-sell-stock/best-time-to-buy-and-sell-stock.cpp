@@ -7,7 +7,6 @@ public:
 
         for (int i = 1; i < prices.size(); i++) {
             smallest[i] = prices[i] < smallest[i - 1] ? prices[i] : smallest[i - 1]; 
-            std::cout << smallest[i] << std::endl;  
         }
         int profit = prices[1] - smallest[0]; 
         for (int i = 1; i < prices.size(); i++) {
